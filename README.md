@@ -1,4 +1,4 @@
-# Corrigé des six TP PHP et MySQL
+
 
 ## Lancement sous Windows avec XAMPP
 
